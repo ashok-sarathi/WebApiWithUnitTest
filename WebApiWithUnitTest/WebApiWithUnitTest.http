@@ -1,0 +1,33 @@
+﻿@WebApiWithUnitTest_HostAddress = https://localhost:7168
+
+GET {{WebApiWithUnitTest_HostAddress}}/api/values
+
+###
+
+GET {{WebApiWithUnitTest_HostAddress}}/api/values/60e0f7a6-5ec5-4de4-bd5b-1593f756ea24
+
+###
+
+POST {{WebApiWithUnitTest_HostAddress}}/api/values
+Content-Type: application/json
+
+{
+  "Type": "Test Type",
+  "IsActive": true
+}
+
+###
+
+PUT {{WebApiWithUnitTest_HostAddress}}/api/values/60e0f7a6-5ec5-4de4-bd5b-1593f756ea24
+Content-Type: application/json
+
+{
+  "Type": "Moq test val",
+  "IsActive": false
+}
+
+###
+
+DELETE {{WebApiWithUnitTest_HostAddress}}/api/values/6416b292-2535-4d78-b742-b3fee96645a7
+
+###
